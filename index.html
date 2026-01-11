@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивная панель управления</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Интерактивная панель управления</h1>
+        <div class="widget-controls">
+            <button id="add-todo-btn" class="add-widget-btn">+ ToDo</button>
+            <button id="add-quote-btn" class="add-widget-btn">+ Цитата</button>
+            <button id="add-weather-btn" class="add-widget-btn">+ Погода</button>
+            <button id="add-clock-btn" class="add-widget-btn">+ Часы</button>
+            <button id="add-timer-btn" class="add-widget-btn">+ Таймер</button>
+            <button id="add-currency-btn" class="add-widget-btn">+ Валюта</button>
+        </div>
+    </header>
+    
+    <main id="dashboard-container" class="dashboard"></main>
+    
+    <script type="module" src="main.js"></script>
+</body>
+</html>
